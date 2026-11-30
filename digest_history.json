@@ -1,84 +1,6 @@
 {
   "items": [
     {
-      "headline": "Kantoko raises $3.5M seed to build clinical-grade ADHD assessment and care platform in Australia",
-      "url": "https://www.forbes.com.au/news/entrepreneurs/australias-adhd-system-made-him-snap-now-hes-raised-millions-to-build-a-new-one/",
-      "category": "Funding & raises",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Atmo Biosciences raises A$12M to commercialise FDA-cleared ingestible gut gas-sensing capsule",
-      "url": "https://www.smartcompany.com.au/startupsmart/eight-anz-startups-that-raised-67-4-million-this-week/",
-      "category": "Funding & raises",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Heidi Health reported in talks to raise $100M+ at $1B+ valuation, targeting unicorn status",
-      "url": "https://news.harisq.com/p/this-week-in-australian-startups-d0f",
-      "category": "Funding & raises",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "ThinkMD.ai secures undisclosed round from J&J Impact Ventures, Verge HealthTech Fund and Boehringer Ingelheim",
-      "url": "https://news.harisq.com/p/this-week-in-australian-startups-d0f",
-      "category": "Funding & raises",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Casana officially launches Smart Seat — a toilet-seat sensor that passively measures blood pressure, heart rate and oxygen saturation",
-      "url": "https://openloophealth.com/blog/digital-health-trends-and-news-august-2026",
-      "category": "New tools & launches",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "FDA CDRH announces TEMPO pilot programme participants for digital health devices and September public meeting on regulatory science",
-      "url": "https://www.fda.gov/medical-devices/medical-devices-news-and-events/cdrh-new-news-and-updates",
-      "category": "New tools & launches",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "FDA proposes reclassification of Digital Breast Tomosynthesis systems, signalling shift in baseline regulatory standard",
-      "url": "https://www.fda.gov/medical-devices/medical-devices-news-and-events/cdrh-new-news-and-updates",
-      "category": "New tools & launches",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Passive, zero-effort health monitoring identified as the next competitive frontier in digital health UX",
-      "url": "https://openloophealth.com/blog/digital-health-trends-and-news-august-2026",
-      "category": "Ideas & trends",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Rock Health H1 2026 data: competitive advantage in digital health shifting from 'AI' label to clinical outcomes and workflow orchestration",
-      "url": "https://www.medtechdive.com/news/digital-health-funding-first-half-2026-rock-health/825414/",
-      "category": "Ideas & trends",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "EU AI Act high-risk obligations now in effect for medical device AI — full compliance deadline set for August 2027",
-      "url": "https://intuitionlabs.ai/articles/fda-ai-medical-device-tracker",
-      "category": "Ideas & trends",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Kantoko closes $3.5M seed backed by Andrew Forrest's Tenmile to fix Australia's broken ADHD care pathway",
-      "url": "https://www.forbes.com.au/news/entrepreneurs/australias-adhd-system-made-him-snap-now-hes-raised-millions-to-build-a-new-one/",
-      "category": "AU / APAC spotlight",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "Atmo Biosciences (Melbourne) raises A$12M to scale FDA-cleared ingestible gut gas capsule toward commercial launch",
-      "url": "https://www.smartcompany.com.au/startupsmart/eight-anz-startups-that-raised-67-4-million-this-week/",
-      "category": "AU / APAC spotlight",
-      "covered": "2026-08-31"
-    },
-    {
-      "headline": "HealthTech dominates Australian startup funding week of 16 August, with three raises and six biotech CUREator+ grants",
-      "url": "https://news.harisq.com/p/this-week-in-australian-startups-d0f",
-      "category": "AU / APAC spotlight",
-      "covered": "2026-08-31"
-    },
-    {
       "headline": "Elucid raises $55M oversubscribed Series D for AI cardiovascular imaging platform",
       "url": "https://www.biospace.com/press-releases/elucid-raises-55-million-in-oversubscribed-series-d-financing",
       "category": "Funding & raises",
@@ -917,6 +839,90 @@
       "url": "https://www.mt.co.kr/en/future/2026/11/22/2026112215104528505",
       "category": "AU / APAC spotlight",
       "covered": "2026-11-23"
+    },
+    {
+      "headline": "Hone Health raises $228M (equity + growth capital) to scale physician-led longevity platform",
+      "url": "https://www.fiercehealthcare.com/digital-health/longevity-platform-hone-health-nabs-228m-build-out-offerings",
+      "category": "Funding & raises",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Science Corporation closes $400M Series D at $3.5B valuation to scale PRIMA retinal implant",
+      "url": "https://techfundingnews.com/science-corp-raises-400m-to-expand-its-prima-vision-implant-in-europe-and-prepare-for-a-us-launch/",
+      "category": "Funding & raises",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Remedy Robotics raises $62M Series B led by DCVC for AI-enabled remote endovascular stroke robot",
+      "url": "https://hitconsultant.net/2026/11/16/remedy-robotics-raises-62-million-series-b-dcvc-endovascular-stroke-robotics/",
+      "category": "Funding & raises",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Knit Health raises $35M Series A led by NEA for clinical world-model predicting patient trajectories",
+      "url": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/",
+      "category": "Funding & raises",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Aevius launches from stealth with $22M led by Insight Partners for clinical intelligence platform",
+      "url": "https://www.healthitanswers.net/health-it-business-news-financial-edition-november-25-2026/",
+      "category": "Funding & raises",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Qure.ai upgrades qTrack to agentic care-coordination platform at RSNA 2026",
+      "url": "https://kingy.ai/news/qure-ai-qtrack-upgrade-radiology-follow-up/",
+      "category": "New tools & launches",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "DeepHealth showcases Reporting Pro and expanded multi-specialty AI portfolio at RSNA 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/11/29/3411571/0/en/deephealth-showcases-one-intelligent-experience-at-rsna-2026.html",
+      "category": "New tools & launches",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Oura acquires Counsel Health for $625M cash — wearable hardware pivots to full-stack primary care",
+      "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
+      "category": "Ideas & trends",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Longevity-as-a-service matures into a distinct VC-backed category with physician oversight at centre",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/11/18/hone-health-228m-general-catalyst-cvf",
+      "category": "Ideas & trends",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Endovascular robotics convergence accelerates: two raises in one week signal race to decentralise stroke care",
+      "url": "https://hitconsultant.net/2026/11/16/remedy-robotics-raises-62-million-series-b-dcvc-endovascular-stroke-robotics/",
+      "category": "Ideas & trends",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Deadly Digital Health receives CRC-P grant in AU Government's $81M cooperative research round",
+      "url": "https://www.pulseit.news/australian-digital-health/deadly-digital-health-among-81m-crc-p-recipients/",
+      "category": "AU / APAC spotlight",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Australia's TGA enforces new AI scribe classification rules from 1 November — dozens of tools may be unregistered medical devices",
+      "url": "https://www.cliniccomply.com.au/blog/tga-cdss-changes-1-november-2026-ai-tools",
+      "category": "AU / APAC spotlight",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Korea's Lunit has two AI mammography studies selected as RSNA 2026 featured breast imaging research",
+      "url": "https://en.sedaily.com/market/2026/11/30/two-lunit-ai-studies-named-featured-research-at-rsna-2026",
+      "category": "AU / APAC spotlight",
+      "covered": "2026-11-30"
+    },
+    {
+      "headline": "Remedy Robotics $62M Series B includes Australian institutional investors Skip Capital, Hostplus, and Blackbird",
+      "url": "https://techstartups.com/2026/11/17/startup-funding-news-today-november-17-2026-alecto-galvanize-therapeutics-corma-noeri-nomad-more/",
+      "category": "AU / APAC spotlight",
+      "covered": "2026-11-30"
     }
   ]
 }
